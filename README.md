@@ -78,9 +78,7 @@ This is the **safe version** of Coeus‑OSINT‑ToolBox.
 
 ---
 
-## 🧊 The Bottom Line
-
-ServiceHub is the **trusted, verified, and actively maintained** alternative to raw OSINT listings.
+- 🧊 ServiceHub is the **trusted, verified, and actively maintained** alternative to raw OSINT listings.
 
 **Use it. Trust it. Build with it.**
 
