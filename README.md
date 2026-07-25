@@ -78,6 +78,36 @@ This is the **safe version** of Coeus‑OSINT‑ToolBox.
 
 ---
 
+## 📚 Repository Contents
+
+| Section | Description | Link |
+|---------|-------------|------|
+| **TOP-SUGGESTED** | Hand-picked, battle-tested services for OSINT & OPSEC | [TOP-SUGGESTED/](TOP-SUGGESTED/) |
+| **SUGGESTED-SERVICES** | Massive archive of 500+ vetted services | [SUGGESTED-SERVICES/](SUGGESTED-SERVICES/) |
+| **OSINT-TOOLS** | Reconnaissance, enumeration, and intelligence tools | [OSINT-TOOLS/](OSINT-TOOLS/) |
+| **OPSEC** | Privacy, anonymity, and operational security | [OPSEC/](OPSEC/) |
+| **INFRASTRUCTURE** | Hosting, VPS, domains, and infrastructure | [INFRASTRUCTURE/](INFRASTRUCTURE/) |
+| **COMMS** | Secure communications and messaging | [COMMS/](COMMS/) |
+| **CRYPTO** | Cryptocurrency, wallets, and financial privacy | [CRYPTO/](CRYPTO/) |
+| **THREAT-INTEL** | Threat intelligence platforms and feeds | [THREAT-INTEL/](THREAT-INTEL/) |
+| **DATA-ENRICHMENT** | Data APIs, enrichment, and aggregation | [DATA-ENRICHMENT/](DATA-ENRICHMENT/) |
+| **AUTOMATION** | Scripting, automation, and workflow tools | [AUTOMATION/](AUTOMATION/) |
+| **VERIFY-TOOLS** | Domain, email, and identity verification | [VERIFY-TOOLS/](VERIFY-TOOLS/) |
+| **Affiliate/ScrapingAnt** | Featured partner — 50% off deal | [Affiliate/ScrapingAnt/](Affiliate/ScrapingAnt/) |
+
+---
+
+## 📋 Service Status Legend
+
+| Status | Meaning |
+|--------|---------|
+| ✅ Active | Service verified and operational |
+| ⚠️ Caution | Service requires caution — limited trust |
+| 🆕 New | Recently added, pending full verification |
+| ❌ Removed | Was listed but removed due to issues |
+
+---
+
 - 🧊 ServiceHub is the **trusted, verified, and actively maintained** alternative to raw OSINT listings.
 
 **Use it. Trust it. Build with it.**
