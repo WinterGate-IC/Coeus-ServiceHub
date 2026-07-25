@@ -97,17 +97,6 @@ This is the **safe version** of Coeus‑OSINT‑ToolBox.
 
 ---
 
-## 📋 Service Status Legend
-
-| Status | Meaning |
-|--------|---------|
-| ✅ Active | Service verified and operational |
-| ⚠️ Caution | Service requires caution — limited trust |
-| 🆕 New | Recently added, pending full verification |
-| ❌ Removed | Was listed but removed due to issues |
-
----
-
 - 🧊 ServiceHub is the **trusted, verified, and actively maintained** alternative to raw OSINT listings.
 
 **Use it. Trust it. Build with it.**
