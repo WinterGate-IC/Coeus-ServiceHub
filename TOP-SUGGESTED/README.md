@@ -6,15 +6,6 @@ Battle-tested services used daily by security researchers, OSINT practitioners, 
 
 ## Featured Partners
 
-### ScrapingAnt — Web Scraping API
-
-ScrapingAnt delivers headless Chrome scraping with automatic proxy rotation, CAPTCHA solving, and JavaScript rendering. Scale data collection without infrastructure overhead.
-
-- **URL:** https://scrapingant.com
-- **Affiliate Link:** https://scrapingant.com/#wintergateic
-- **Discount Code:** `WinterGateIC` — 50% off
-- **Use case:** OSINT data collection, competitive intelligence, price monitoring, lead enrichment, dark web surface scraping
-
 ### Xocipher — Privacy Engineering & Bug Bounty Tooling
 
 Solo security practice specializing in device hardening, privacy migration, and offensive tooling for bug bounty researchers. No affiliations — they recommend tools based on merit alone.
