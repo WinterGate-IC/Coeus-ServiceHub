@@ -128,7 +128,7 @@
 | Namechk | https://namechk.com | Username availability |
 | KnowEm | https://knowem.com | Username check |
 | CheckUser | https://checkuser.org | Username checker |
-| UserSearch.org | https://usersearch.org | Username search |
+| UserSearch.com | https://usersearch.com/ | Username search |
 | PeepDB | https://github.com/berzerk0/PeepDB | Username checker |
 | Nexfil | https://github.com/thewhiteh4t/nexfil | Profile finder |
 | SocialPath | https://github.com/zeropwn/socialpath | Social media OSINT |
